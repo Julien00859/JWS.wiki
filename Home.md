@@ -16,7 +16,8 @@ Chaque plugin sera contenu dans un JAR. Un fichier `plugin.yml` décrira ce dern
 name: "ExemplePlugin"
 author: "Nicolas Surleraux & Julien Castiaux"
 mainClass: "ephec.nsjc.example.plugin.Main"
-version: "1.0"```
+version: "1.0"
+```
 
 # CLI
 
