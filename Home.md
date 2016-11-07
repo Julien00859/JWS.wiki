@@ -15,7 +15,7 @@ Nos modèles serviront au parser HTTP afin de stocker les entêtes et les requê
 Dans les contrôleurs, nous aurons le gestionnaire de requêtes qui lira les requêtes, les encapsulera dans nos modèles et passera le résultat aux différents composants qui permettent de construire une réponse comme le chargeur de fichier et le constructeur de réponse en lui-même.
 
 ## View 
-#### CLI
+### CLI
 
 La CLI permettra d'observer les requêtes en direct via un access log comme Apache le fait. On pourra aussi écrire des requêtes HTTP en dur et observer le résultat de celles-ci.
 
