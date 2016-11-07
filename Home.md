@@ -4,10 +4,21 @@ Notre projet consistera en un serveur HTTP léger, implémenté depuis la RFC 26
 
 Le serveur pourra prendre en charge des requêtes GET, POST (via JSON et/ou des formulaires), l'upload de fichier via PUT et la gestion d'erreur en HTTP.
 
-# CLI
+Au niveau des encodages, celui-ci prendra en charge le Chunked Encoding et les différents types de compressions définies en HTTP 1.1
 
-La CLI permettra d'observer les requêtes en direct et d'en soumettre.
+# Modele MVC
 
-# GUI
+## Model
+Nos modèles serviront au parser HTTP afin de stocker les entêtes et les requêtes HTTP ainsi qu'au constructeur de réponse pour fabriquer ces dernières.
+
+## Controller
+Dans les contrôleurs, nous aurons le gestionnaire de requêtes qui lira les requêtes, les encapsulera dans nos modèles et passera le résultat aux différents composants qui permettent de construire une réponse comme le chargeur de fichier et le constructeur de réponse en lui-même.
+
+## View 
+#### CLI
+
+La CLI permettra d'observer les requêtes en direct via un access log comme Apache le fait. On pourra aussi écrire des requêtes HTTP en dur et observer le résultat de celles-ci.
+
+### GUI
 
 La GUI sera un navigateur web. Il permettra d'afficher les résultats du serveur de manière visuelle.
