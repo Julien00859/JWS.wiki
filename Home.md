@@ -19,6 +19,8 @@ Dans les contrôleurs, nous aurons le gestionnaire de requêtes qui lira les req
 
 La CLI permettra d'observer les requêtes en direct via un access log comme Apache le fait. On pourra aussi écrire des requêtes HTTP en dur et observer le résultat de celles-ci.
 
+Elle permettra aussi de démarrer, stopper et redémarrer le serveur via 3 boutons.
+
 ### GUI
 
 La GUI sera un navigateur web. Il permettra d'afficher les résultats du serveur de manière visuelle.
