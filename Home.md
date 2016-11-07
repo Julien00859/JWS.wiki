@@ -9,10 +9,10 @@ Au niveau des encodages, celui-ci prendra en charge le Chunked Encoding et les d
 # Modele MVC
 
 ## Model
-Nos modèles serviront au parser HTTP afin de stocker les entêtes et les requêtes HTTP ainsi qu'au constructeur de réponse pour fabriquer ces dernières.
+Nos modèles serviront au parser HTTP afin de stocker les entêtes et les requêtes HTTP ainsi qu'au constructeur de réponses pour fabriquer ces dernières.
 
 ## Controller
-Dans les contrôleurs, nous aurons le gestionnaire de requêtes qui lira les requêtes, les encapsulera dans nos modèles et passera le résultat aux différents composants qui permettent de construire une réponse comme le chargeur de fichier et le constructeur de réponse en lui-même.
+Dans les contrôleurs, nous aurons le gestionnaire de requêtes qui lira les requêtes, les encapsulera dans nos modèles et passera le résultat aux différents composants qui permettent de construire une réponse comme le chargeur de fichier et le constructeur de réponses en lui-même.
 
 ## View 
 ### CLI
