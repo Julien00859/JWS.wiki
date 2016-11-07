@@ -1,3 +1,8 @@
+Le groupe est constiué de:
+
+* Surleraux Nicolas 2TL2
+* Castiaux Julien 2TL2
+
 # Description du projet
 
 Notre projet consistera en un serveur HTTP léger, implémenté depuis la RFC 2616 (nous n'en implémenterons qu'une petite partie, vu la taille de cette dernière). 
