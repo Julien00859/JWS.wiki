@@ -1,0 +1,1 @@
+![UML](https://raw.githubusercontent.com/Julien00859/JWS/master/uml/UML_GROUP_21.svg)
