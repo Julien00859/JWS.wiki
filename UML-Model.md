@@ -1,1 +1,1 @@
-![UML](https://cdn.rawgit.com/Julien00859/JWS/master/uml/UML_GROUP_21.svg)
+![UML](https://cdn.rawgit.com/Julien00859/JWS/master/uml/UML-model.png)
