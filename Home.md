@@ -35,7 +35,7 @@ Les headers sont dynamiquement reconnus mais aucun n’est pris en compte.
 
 ## Diagramme UML du modèle
 
--todo-
+[UML Model](https://github.com/Julien00859/JWS/wiki/UML-Model)
 
 ## Mode d'emploie pour installer l'application
 
@@ -47,7 +47,7 @@ Les headers sont dynamiquement reconnus mais aucun n’est pris en compte.
 
 ```
 cd dossier
-java -jar Jacpb-Walid-Sulivan.jar
+java -jar Jacob-Walid-Sulivan.jar
 ```
 
 4) L'application ainsi lancée devient pilotable depuis la CLI (pour avez accès à la commande `GET`) ou la GUI (depuis les différents menu proposés)
