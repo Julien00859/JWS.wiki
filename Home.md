@@ -15,8 +15,10 @@
 
 3) Lancer l'application depuis la ligne de commande
 
-```cd dossier
-java -jar Jacpb-Walid-Sulivan.jar```
+```
+cd dossier
+java -jar Jacpb-Walid-Sulivan.jar
+```
 
 4) L'application ainsi lancée devient pilotable depuis la CLI (pour avez accès à la commande `GET`) ou la GUI (depuis les différents menu proposés)
 
