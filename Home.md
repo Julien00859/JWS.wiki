@@ -3,6 +3,36 @@
 * Julien Castiaux (Julien00859)
 * Nicolas Surleraux (izanagi1995)
 
+## Cahier des charges
+
+### But du projet
+
+Implémenter une partie de la RFC 2616 (Hypertext Transfer Protocol -- HTTP/1.1) en Java afin de faire tourner un serveur web minimaliste pilotable depuis différentes interfaces (une CLI, une GUI)
+Chacune des interfaces permet de:
+
+* Effectuer une des trois requêtes implémentées
+* Récupérer le résultat
+* Afficher les logs de l’application
+* Gérer le serveur
+
+### Parties implémentées, utilisées
+
+Requêtes:
+
+* GET (télécharger une ressource)
+* POST (téléverser une ressource)
+* DELETE (supprimer une ressource)
+
+Codes de réponse:
+
+* 200, ok
+* 400, bad request
+* 404, not found
+* 500, internal error
+* 501, not implemented
+
+Les headers sont dynamiquement reconnus mais aucun n’est pris en compte.
+
 ## Diagramme UML du modèle
 
 -todo-
