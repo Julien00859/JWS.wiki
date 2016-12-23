@@ -1,26 +1,27 @@
-# Description du projet
+## Composition du groupe:
 
-Notre projet consistera en un serveur HTTP léger, implémenté depuis la RFC 2616 (nous n'en implémenterons qu'une petite partie, vu la taille de cette dernière). 
+* Julien Castiaux (Julien00859)
+* Nicolas Surleraux (izanagi1995)
 
-Le serveur pourra prendre en charge des requêtes GET, POST (via JSON et/ou des formulaires), l'upload de fichier via PUT et la gestion d'erreur en HTTP.
+## Diagramme UML du modèle
 
-Au niveau des encodages, celui-ci prendra en charge le Chunked Encoding et les différents types de compressions définies en HTTP 1.1
+-todo-
 
-# Modele MVC
+## Mode d'emploie pour installer l'application
 
-## Model
-Nos modèles serviront au parser HTTP afin de stocker les entêtes et les requêtes HTTP ainsi qu'au constructeur de réponses pour fabriquer ces dernières.
+1) Télécharger la dernière version du projet au format **jar** depuis [la page des release](https://github.com/Julien00859/JWS/releases)
 
-## Controller
-Dans les contrôleurs, nous aurons le gestionnaire de requêtes qui lira les requêtes, les encapsulera dans nos modèles et passera le résultat aux différents composants qui permettent de construire une réponse comme le chargeur de fichier et le constructeur de réponses en lui-même.
+2) Placer le fichier téléchargé dans un dossier vide
 
-## View 
-### CLI
+3) Lancer l'application depuis la ligne de commande
 
-La CLI permettra d'observer les requêtes en direct via un access log comme Apache le fait. On pourra aussi écrire des requêtes HTTP en dur et observer le résultat de celles-ci.
+```cd dossier
+java -jar Jacpb-Walid-Sulivan.jar```
 
-Elle permettra aussi de démarrer, stopper et redémarrer le serveur via 3 boutons.
+4) L'application ainsi lancée devient pilotable depuis la CLI (pour avez accès à la commande `GET`) ou la GUI (depuis les différents menu proposés)
 
-### GUI
+5) Vous pouvez ajouter votre site dans le dossier `www` qui aura été créé et y accéder depuis votre navigateur.
 
-La GUI sera un navigateur web. Il permettra d'afficher les résultats du serveur de manière visuelle.
+## Ressources additionnel
+
+* [Rapport complet](https://docs.google.com/document/d/19KCZepUPdVtIyHjB0ZJq3IQ5YRf_0qR4NkudB6rUe3o/edit?usp=sharing)
